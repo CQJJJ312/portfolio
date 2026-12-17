@@ -21,11 +21,11 @@ export const projects = [
   { designFiles: [{"type":"image","src":"/media/design-newbalance/1.png","width":2334,"height":1681},{"type":"image","src":"/media/design-newbalance/2.png","width":3394,"height":1285},{"type":"image","src":"/media/design-newbalance/3.png","width":2375,"height":1681},{"type":"image","src":"/media/design-newbalance/4.png","width":2120,"height":1681},{"type":"image","src":"/media/design-newbalance/5.png","width":2757,"height":1214},{"type":"video","src":"/media/design-newbalance/6.mp4","width":640,"height":352},{"type":"image","src":"/media/design-newbalance/7.png","width":4271,"height":1160},{"type":"image","src":"/media/design-newbalance/8.png","width":2009,"height":1682}], id: 'new-balance', name: 'New Balance', layout: 'new-balance', subtitle: 'ABZORB 1890', client: 'New Balance', year: '2026', roles: ['Graphic Design', 'Motion Design'], description: {
   "zh": [
     "围绕「1890寻常之外」主题，New Balance 通过线下红人体验与拍照传播，结合天猫直播，实现线上线下联动传播。创意将拍照本身变成一场视觉游戏，呼应雷内·马格利特的超现实趣味，通过透视错位与虚实转换，让来宾进入画面，创造意想不到的照片。",
-    "我提出将体验与传播放在同一过程中：来宾参与视觉游戏的同时，也完成了可供分享的影像创作。我负责项目的平面视觉设计与动态内容制作，包括现场视觉物料、品牌传播设计及动态邀请函。"
+    "活动将体验与传播自然结合，让来宾在参与视觉游戏的同时，创作出可供分享的影像内容。我负责项目的平面视觉设计与动态内容制作，包括现场视觉物料、品牌传播设计及动态邀请函。"
   ],
   "en": [
     "Under “1890 Beyond the Ordinary,” New Balance combined offline creator experiences, photo-led sharing, and Tmall livestreaming. Inspired by René Magritte, the concept turned photography into a visual game, using perspective illusions and shifts between real and imagined space to create unexpected images as guests became part of each scene.",
-    "I proposed uniting participation and communication through shareable photographs, and delivered graphic and motion design across on-site materials, brand communications, and animated invitations."
+    "The event brought participation and sharing together, allowing guests to create shareable images through playful visual experiences. I was responsible for graphic and motion design, including on-site materials, brand communications, and animated invitations."
   ]
 }, images: [
     image('newbalance','space.jpg','ABZORB 1890 event space with curved installation',1440,960),
